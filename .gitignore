@@ -1,0 +1,22 @@
+# Java class files
+*.class
+
+# Log files
+*.log
+test.log
+
+# Temporary test files
+demo.txt
+test.txt
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Build folders
+bin/
+out/
